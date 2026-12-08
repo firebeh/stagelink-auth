@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>正在返回 StageLink...</title>
+  <style>
+    body { font-family: sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; margin: 0; background: #0f172a; color: #fff; text-align: center; padding: 20px; }
+    a { margin-top: 20px; padding: 14px 28px; background: #3b82f6; color: #fff; text-decoration: none; border-radius: 10px; font-weight: bold; font-size: 16px; }
+  </style>
+</head>
+<body>
+  <p>登录授权成功，正在自动返回 StageLink App...</p>
+  <a id="backBtn" href="#">点击立即返回 StageLink App</a>
+  <script>
+    const target = 'com.stagelink.app://login-callback' + window.location.hash + window.location.search;
+    document.getElementById('backBtn').href = target;
+    window.location.replace(target);
+  </script>
+</body>
+</html>
